@@ -1,0 +1,6 @@
+{
+  "name": "Estimulação Visual - Darlene Kloster",
+  "description": "Website profissional de Estimulação Visual, Baixa Visão, Neurovisão e Reeducação Visuopostural por Darlene Kloster. Agendamento de consultas e conteúdos educativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
