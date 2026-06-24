@@ -94,7 +94,7 @@ export default function App() {
           <a href="#" id="header-logo-link" className="flex items-center gap-3 group">
             <div className="relative w-11 h-11 rounded-full overflow-hidden shadow-sm border border-slate-200/60 bg-white flex items-center justify-center p-0.5 group-hover:scale-105 transition-transform duration-300">
               <img 
-                src="https://i.postimg.cc/yxsq2PzK/d-Yis-F.jpg" 
+                src="https://i.postimg.cc/pdywVngt/Gemini-Generated-Image-vxl628vxl628vxl6.png" 
                 alt="Estimulação Visual Logo" 
                 className="w-full h-full object-cover rounded-full"
                 referrerPolicy="no-referrer"
@@ -762,7 +762,7 @@ export default function App() {
 
       {/* FLOATING LEFT ASSISTANT */}
       {!assistantDismissed && (
-        <div className="fixed left-6 bottom-24 z-50 flex items-end gap-3.5 max-w-[320px] transition hidden sm:flex animate-float">
+        <div className="fixed left-4 sm:left-6 bottom-24 z-50 flex items-end gap-2 sm:gap-3.5 max-w-[260px] sm:max-w-[320px] transition flex animate-float">
           <button 
             id="dismiss-assistant-btn"
             onClick={() => setAssistantDismissed(true)} 
@@ -775,7 +775,7 @@ export default function App() {
             <div className="absolute inset-0 bg-blue-500 rounded-full animate-pulse-ring opacity-60"></div>
             <div className="relative w-14 h-14 rounded-full border-4 border-blue-600 shadow-2xl overflow-hidden bg-white">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150&h=150" 
+                src="https://i.postimg.cc/2ysWzV2L/Chat-GPT-Image-23-de-jun-de-2026-18-29-04.png" 
                 alt="Avatar Darlene Kloster" 
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover" 
